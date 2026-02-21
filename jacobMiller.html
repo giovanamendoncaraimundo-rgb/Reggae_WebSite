@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jacob Miller - Artistas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="shortcut icon" href="imagens/img_R.webp" type="image/x-icon">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Gideon+Roman&display=swap');
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagens/img_ReggaeLogo.webp" alt="logo">
+            </a>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav class="nav" id="nav-menu">
+            <ul class="menu">
+                <li><a href="historia.html">História</a></li>
+
+                <li class="has-submenu">
+                    <a href="#" class="active">Artistas</a>
+                    <span class="submenu-toggle">+</span>
+                    <ul class="submenu">
+                        <li><a href="bobMarley.html">Bob Marley</a></li>
+                        <li><a href="peterTosh.html">Peter Tosh</a></li>
+                        <li><a href="desmondDekker.html">Desmond Dekker</a></li>
+                        <li><a href="jacobMiller.html">Jacob Miller</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="instrumentos.html">Instrumentos</a></li>
+                <li><a href="discografia.html">Discografia</a></li>
+                <li><a href="curiosidades.html">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Jacob Miller | (1952-1980)</h1>
+            <div class="content-wrapper bloco-album">
+                <div class="text-content">
+                    <p>Jacob Miller nasceu em 4 de maio de 1952, na Jamaica, em uma família que rapidamente percebeu seu
+                        talento vocal. Crescendo em Kingston, ele teve contato desde muito jovem com o ambiente dos
+                        estúdios de gravação locais, o que o levou a gravar suas primeiras faixas aos treze anos em
+                        pequenos selos locais. Essa infância imersa na cultura musical jamaicana foi fundamental para a
+                        formação de seu estilo único. O encontro com o produtor Augustus Pablo foi decisivo para sua
+                        carreira: após essa parceria, Miller firmou-se como voz solo, lançando as primeiras faixas que
+                        mesclavam o roots reggae com melodias marcantes e letras espirituais, expressando sua profunda
+                        ligação com o movimento Rastafári.</p>
+
+                    <img src="imagens/img_Jacob (1).webp"
+                        alt=" A imagem mostra Jacob Miller, um cantor de reggae jamaicano. ">
+
+                    <h2 class="caption"> A imagem mostra Jacob Miller, um cantor de reggae jamaicano. </h2>
+
+                    <p>Sua carreira ganhou impulso definitivo ao se tornar o vocalista principal da banda Inner Circle,
+                        uma das mais respeitadas e influentes do reggae jamaicano. Durante os anos 1970, com os Inner
+                        Circle, Miller gravou clássicos do roots como “Tenement Yard”, “Forward Jah Jah Children” e
+                        “Tired Fe Lick Weed In a Bush”. Sua voz potente e vibrato marcante, aliados à sua simpatia e
+                        energia no palco, fizeram dele um dos artistas mais carismáticos da era de ouro do reggae. As
+                        letras de suas músicas traziam uma combinação de críticas sociais e políticas com humor e
+                        otimismo, tornando suas performances intensamente envolventes e conectadas com o público.</p>
+                    <p>Além de seu trabalho com os Inner Circle, Jacob Miller também colaborou com artistas renomados,
+                        especialmente Augustus Pablo, e lançou discos solo que ganharam reconhecimento tanto na Jamaica
+                        quanto no cenário internacional. Seu talento para criar melodias cativantes e letras espirituais
+                        conquistou admiradores ao redor do mundo, destacando-o como uma das vozes mais autênticas e
+                        influentes do reggae. A expressão de sua fé Rastafári e sua visão otimista da vida eram
+                        elementos marcantes em sua música, que transmitia mensagens de paz, esperança e resistência.</p>
+
+                    <img src="imagens/img_Jacob (2).webp"
+                        alt="A imagem mostra Bob Marley, o icónico cantor jamaicano, ao lado do também músico de reggae Jacob Miller. ">
+
+                    <h2 class="caption">A imagem mostra Bob Marley, o icónico cantor jamaicano, ao lado do também músico
+                        de reggae Jacob Miller.</h2>
+
+                    <p>Infelizmente, a trajetória de Jacob Miller foi abruptamente interrompida em março de 1980, quando
+                        ele faleceu em um acidente de carro aos 27 anos. Apesar da curta carreira, o legado que deixou é
+                        imenso, consolidando-o como uma lenda do reggae. Sua autenticidade, espiritualidade e habilidade
+                        de comunicar mensagens profundas por meio da música continuam a inspirar gerações de artistas e
+                        fãs ao redor do mundo, mantendo viva a memória de um dos grandes nomes da história do reggae.
+                    </p>
+
+                </div>
+                <div class="image-content">
+                    <video src="videos/BadBoys.mp4" controls></video>
+                    <h2 class="caption">“Bad Boys” → Vídeo</h2>
+                    <audio src="audios/Jacob Miller - Tenement Yard.mp3" controls></audio>
+                    <h2 class="caption">“Tenement Yard”</h2>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-credits">
+            <p>Desenvolvido por:</p>
+            <p>Giovana Mendonça Raimundo & Rafaela Teles Simões de Freitas | SESI-1B 2025</p>
+        </div>
+
+        <div class="footer-contacts">
+            <div class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>(12) 99143-3190</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>(12) 99191-5894</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <a href="#" id="scrollTopBtn" title="Voltar ao Topo">▲</a>
+
+    <script>
+        // Função para mostrar/esconder o menu principal (hambúrguer)
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Opcional: Fecha o menu se o usuário redimensionar a janela
+        window.addEventListener("resize", () => {
+            if (window.innerWidth > 900) {
+                const navMenu = document.getElementById('nav-menu');
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // LÓGICA CORRETA PARA OS ÍCONES DE SUBMENU
+        const submenuToggles = document.querySelectorAll('.submenu-toggle');
+
+        submenuToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const submenu = toggle.nextElementSibling;
+                if (submenu && submenu.classList.contains('submenu')) {
+                    submenu.classList.toggle('submenu-active');
+                    toggle.classList.toggle('open');
+                    if (toggle.classList.contains('open')) {
+                        toggle.textContent = '−'; // Símbolo de menos
+                    } else {
+                        toggle.textContent = '+';
+                    }
+                }
+            });
+        });
+
+        /* --- CÓDIGO DO BOTÃO "VOLTAR AO TOPO" --- */
+        let scrollTopButton = document.getElementById("scrollTopBtn");
+        window.onscroll = function () {
+            if (scrollTopButton) {
+                scrollFunction();
+            }
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                scrollTopButton.style.display = "block";
+            } else {
+                scrollTopButton.style.display = "none";
+            }
+        }
+
+    </script>
+</body>
+
+</html>

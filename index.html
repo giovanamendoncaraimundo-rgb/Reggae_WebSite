@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reggae - Início</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="shortcut icon" href="imagens/img_R.webp" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Gideon+Roman&display=swap');
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagens/img_ReggaeLogo.webp" alt="logo">
+            </a>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav class="nav" id="nav-menu">
+            <ul class="menu">
+                <li><a href="historia.html">História</a></li>
+                <li class="has-submenu">
+                    <a href="#">Artistas</a>
+                    <span class="submenu-toggle">+</span>
+                    <ul class="submenu">
+                        <li><a href="bobMarley.html">Bob Marley</a></li>
+                        <li><a href="peterTosh.html">Peter Tosh</a></li>
+                        <li><a href="desmondDekker.html">Desmond Dekker</a></li>
+                        <li><a href="jacobMiller.html">Jacob Miller</a></li>
+                    </ul>
+                </li>
+                <li><a href="instrumentos.html">Instrumentos</a></li>
+                <li><a href="discografia.html">Discografia</a></li>
+                <li><a href="curiosidades.html">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <h1><q>O reggae não é para se ouvir é para se sentir. Quem não o sente não o conhece.</q></h1>
+        <h2><i>-Bob Marley</i></h2>
+    </div>
+
+    <main>
+
+        <section>
+            <div class="content-wrapper">
+
+                <div class="text-content">
+                    <h3>O que é o reggae?</h3>
+                    <p>O Reggae é mais do que um estilo musical — é uma cultura, uma mensagem e um movimento. Nascido na
+                        Jamaica, ele conquistou o mundo com seus ritmos marcantes e letras que falam de amor, igualdade
+                        e
+                        resistência.</p>
+                    <p>Aqui você vai descobrir a história, os artistas, os instrumentos e as músicas que fizeram
+                        do Reggae um símbolo de paz e união. Navegue pelo menu ou comece por uma das seções abaixo.</p>
+                </div>
+
+                <div class="image-content">
+                    <img src="imagens/img_BobMarley.webp" alt="Imagem de Bob Marley, o maior ícone do gênero.">
+                    <h2 class="caption">Bob Marley, o maior ícone do gênero.</h2>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h3>Explore as Seções</h3>
+
+            <table class="instrument-table">
+                <tr>
+                    <td>
+                        <a href="historia.html">
+                            <div class="instrument-card">
+                                <img src="imagens/img_Historia.webp" alt="Link para a página História">
+                                <h2>História</h2>
+                                <p>Descubra as raízes do Ska, Rocksteady e a ascensão do Reggae.</p>
+                            </div>
+                        </a>
+                    </td>
+                    <td>
+                        <a href="discografia.html">
+                            <div class="instrument-card">
+                                <img src="imagens/img_Discografia (1).webp" alt="Link para a página Discografia">
+                                <h2>Discografia</h2>
+                                <p>Confira os álbuns mais importantes e influentes da história do reggae.</p>
+                            </div>
+                        </a>
+                    </td>
+                    <td>
+                        <a href="instrumentos.html">
+                            <div class="instrument-card">
+                                <img src="imagens/img_Instrumentos.webp" alt="Link para a página Instrumentos">
+                                <h2>Instrumentos</h2>
+                                <p>Veja a tabela com os instrumentos que criam a batida "One Drop".</p>
+                            </div>
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+    <footer>
+        <div class="footer-credits">
+            <p>Desenvolvido por:</p>
+            <p>Giovana Mendonça Raimundo & Rafaela Teles Simões de Freitas | SESI-1B 2025</p>
+        </div>
+
+        <div class="footer-contacts">
+            <div class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>(12) 99143-3190</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>(12) 99191-5894</span>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scrollTopBtn" title="Voltar ao Topo">▲</a>
+
+    <script>
+        // Função para mostrar/esconder o menu principal (hambúrguer)
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Opcional: Fecha o menu se o usuário redimensionar a janela
+        window.addEventListener("resize", () => {
+            if (window.innerWidth > 900) {
+                const navMenu = document.getElementById('nav-menu');
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // LÓGICA CORRETA PARA OS ÍCONES DE SUBMENU
+        const submenuToggles = document.querySelectorAll('.submenu-toggle');
+
+        submenuToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const submenu = toggle.nextElementSibling;
+                if (submenu && submenu.classList.contains('submenu')) {
+                    submenu.classList.toggle('submenu-active');
+                    toggle.classList.toggle('open');
+                    if (toggle.classList.contains('open')) {
+                        toggle.textContent = '−'; // Símbolo de menos
+                    } else {
+                        toggle.textContent = '+';
+                    }
+                }
+            });
+        });
+
+        /* --- CÓDIGO DO BOTÃO "VOLTAR AO TOPO" --- */
+        let scrollTopButton = document.getElementById("scrollTopBtn");
+        window.onscroll = function() {
+            if (scrollTopButton) { 
+                scrollFunction();
+            }
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                scrollTopButton.style.display = "block";
+            } else {
+                scrollTopButton.style.display = "none";
+            }
+        }
+    </script>
+</body>
+
+</html>

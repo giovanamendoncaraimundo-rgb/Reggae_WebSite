@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instrumentos - Reggae</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="shortcut icon" href="imagens/img_R.webp" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Gideon+Roman&display=swap');
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagens/img_ReggaeLogo.webp" alt="logo">
+            </a>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav class="nav" id="nav-menu">
+            <ul class="menu">
+                <li><a href="historia.html">História</a></li>
+
+                <li class="has-submenu">
+                    <a href="#">Artistas</a>
+                    <span class="submenu-toggle">+</span>
+                    <ul class="submenu">
+                        <li><a href="bobMarley.html">Bob Marley</a></li>
+                        <li><a href="peterTosh.html">Peter Tosh</a></li>
+                        <li><a href="desmondDekker.html">Desmond Dekker</a></li>
+                        <li><a href="jacobMiller.html">Jacob Miller</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="instrumentos.html" class="active">Instrumentos</a></li>
+                <li><a href="discografia.html">Discografia</a></li>
+                <li><a href="curiosidades.html">Curiosidades</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <h1>Instrumentos do Reggae</h1>
+        <p>A sonoridade única do reggae vem da combinação rítmica de seus instrumentos fundamentais. Conheça os
+            principais:</p>
+
+        <table class="instrument-table">
+
+            <tr>
+                <td>
+                    <a href="https://pt.wikipedia.org/wiki/Guitarra_r%C3%ADtmica">
+                        <div class="instrument-card">
+                            <img src="imagens/img_Instrumento (1).webp" alt="Guitarra Elétrica">
+                            <h2>Guitarra (Rhythm)</h2>
+                            <p>Famosa pela batida "skank", tocada no contratempo, dando o ritmo "reggae".</p>
+                        </div>
+                    </a>
+
+                </td>
+                <td>
+                    <a href="https://pt.wikipedia.org/wiki/Baixo">
+                        <div class="instrument-card">
+                            <img src="imagens/img_Instrumento (2).webp" alt="Baixo Elétrico">
+                            <h2>Baixo (Bass)</h2>
+                            <p>O coração do reggae. Suas linhas são pesadas, melódicas e criam a "vibração".</p>
+                        </div>
+                    </a>
+                </td>
+                <td>
+                    <a href="https://pt.wikipedia.org/wiki/Bateria_(instrumento_musical)">
+                        <div class="instrument-card">
+                            <img src="imagens/img_Instrumento (3).webp" alt="Bateria">
+                            <h2>Bateria (Drums)</h2>
+                            <p>Marca o "one drop", o ritmo característico onde o bumbo e o aro da caixa batem juntos no
+                                terceiro tempo.</p>
+                        </div>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <a href="https://pt.wikipedia.org/wiki/Teclado_(instrumento_musical)">
+                        <div class="instrument-card">
+                            <img src="imagens/img_Instrumento (4).jpg" alt="Teclado/Órgão">
+                            <h2>Teclado / Órgão</h2>
+                            <p>Usado para o "bubble" (acordes rítmicos que seguem o baixo) e para melodias.</p>
+                        </div>
+                    </a>
+                </td>
+                <td>
+                    <a href="https://pt.wikipedia.org/wiki/Instrumento_de_percuss%C3%A3o">
+                        <div class="instrument-card">
+                            <img src="imagens/img_Instrumento(5).webp" alt="Percussão (Nyabinghi)">
+                            <h2>Percussão</h2>
+                            <p>Inclui tambores Nyabinghi, bongôs e congas, que dão a raiz africana ao som.</p>
+                        </div>
+                    </a>
+                </td>
+                <td>
+                    <a href="https://pt.wikipedia.org/wiki/Metais">
+                        <div class="instrument-card">
+                            <img src="imagens/img_Instrumento (6).webp" alt="Metais (Sopro)">
+                            <h2>Metais (Sopro)</h2>
+                            <p>Trompetes, trombones e saxofones são muito usados para tocar as linhas melódicas
+                                principais.
+                            </p>
+                        </div>
+                    </a>
+                </td>
+            </tr>
+
+        </table>
+
+    </main>
+
+    <footer>
+        <div class="footer-credits">
+            <p>Desenvolvido por:</p>
+            <p>Giovana Mendonça Raimundo & Rafaela Teles Simões de Freitas | SESI-1B 2025</p>
+        </div>
+
+        <div class="footer-contacts">
+            <div class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>(12) 99143-3190</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>(12) 99191-5894</span>
+            </div>
+        </div>
+    </footer>
+
+
+    <a href="#" id="scrollTopBtn" title="Voltar ao Topo">▲</a>
+
+    <script>
+        // Função para mostrar/esconder o menu principal (hambúrguer)
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Opcional: Fecha o menu se o usuário redimensionar a janela
+        window.addEventListener("resize", () => {
+            if (window.innerWidth > 900) {
+                const navMenu = document.getElementById('nav-menu');
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // LÓGICA CORRETA PARA OS ÍCONES DE SUBMENU
+        const submenuToggles = document.querySelectorAll('.submenu-toggle');
+
+        submenuToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const submenu = toggle.nextElementSibling;
+                if (submenu && submenu.classList.contains('submenu')) {
+                    submenu.classList.toggle('submenu-active');
+                    toggle.classList.toggle('open');
+                    if (toggle.classList.contains('open')) {
+                        toggle.textContent = '−'; // Símbolo de menos
+                    } else {
+                        toggle.textContent = '+';
+                    }
+                }
+            });
+        });
+
+        /* --- CÓDIGO DO BOTÃO "VOLTAR AO TOPO" --- */
+        let scrollTopButton = document.getElementById("scrollTopBtn");
+        window.onscroll = function () {
+            if (scrollTopButton) {
+                scrollFunction();
+            }
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                scrollTopButton.style.display = "block";
+            } else {
+                scrollTopButton.style.display = "none";
+            }
+        }
+
+    </script>
+</body>
+
+</html>
